@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cruz e Carvalho | Sistema de Vendas</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f8f8f8;
+      color: #333;
+    }
+
+    header {
+      background: #000;
+      color: #fff;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 20px;
+    }
+
+    .btn {
+      background: #000;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #333;
+    }
+
+    .banner {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://via.placeholder.com/1400x500') center/cover;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .banner h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .banner p {
+      margin-bottom: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .produto {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      text-align: center;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .produto:hover {
+      transform: translateY(-5px);
+    }
+
+    .produto img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .produto h3 {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .preco {
+      color: green;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .parcelamento {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    .beneficios {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin-top: 50px;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .beneficio {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .avaliacoes {
+      margin-top: 50px;
+      text-align: center;
+    }
+
+    .avaliacao {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 10px;
+      display: inline-block;
+      max-width: 300px;
+    }
+
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    /* WhatsApp flutuante */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      font-size: 20px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Cruz e Carvalho</h1>
+  <a href="#" class="btn">Ver Produtos</a>
+</header>
+
+<section class="banner">
+  <h2>Compre com Segurança e Qualidade</h2>
+  <p>Produtos selecionados com entrega rápida para todo Brasil</p>
+  <a href="#" class="btn">Comprar Agora</a>
+</section>
+
+<div class="container">
+
+  <h2 style="margin-bottom:20px;">🔥 Produtos em Destaque</h2>
+
+  <div class="produtos">
+
+    <div class="produto">
+      <img src="https://via.placeholder.com/300" alt="Produto">
+      <h3>Produto Premium</h3>
+      <p class="preco">R$ 129,90</p>
+      <p class="parcelamento">ou 12x de R$ 12,99</p>
+      <a href="#" class="btn">Comprar Agora</a>
+    </div>
+
+    <div class="produto">
+      <img src="https://via.placeholder.com/300" alt="Produto">
+      <h3>Produto Mais Vendido</h3>
+      <p class="preco">R$ 89,90</p>
+      <p class="parcelamento">ou 12x de R$ 8,99</p>
+      <a href="#" class="btn">Comprar Agora</a>
+    </div>
+
+    <div class="produto">
+      <img src="https://via.placeholder.com/300" alt="Produto">
+      <h3>Produto Top</h3>
+      <p class="preco">R$ 159,90</p>
+      <p class="parcelamento">ou 12x de R$ 15,99</p>
+      <a href="#" class="btn">Comprar Agora</a>
+    </div>
+
+  </div>
+
+  <div class="beneficios">
+
+    <div class="beneficio">
+      <h3>🚚 Frete Rápido</h3>
+      <p>Entrega para todo Brasil</p>
+    </div>
+
+    <div class="beneficio">
+      <h3>🔒 Compra Segura</h3>
+      <p>Ambiente 100% protegido</p>
+    </div>
+
+    <div class="beneficio">
+      <h3>💳 PIX e Cartão</h3>
+      <p>Pague como quiser</p>
+    </div>
+
+  </div>
+
+  <div class="avaliacoes">
+    <h2>⭐ Avaliações</h2>
+
+    <div class="avaliacao">
+      <p>"Produto excelente, entrega rápida!"</p>
+      <strong>- Cliente satisfeito</strong>
+    </div>
+
+    <div class="avaliacao">
+      <p>"Qualidade surpreendente, recomendo."</p>
+      <strong>- Cliente satisfeito</strong>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Cruz e Carvalho - Todos os direitos reservados</p>
+</footer>
+
+<!-- Botão WhatsApp -->
+<a href="https://wa.me/5562981167032" class="whatsapp">💬</a>
+
+</body>
+</html>
